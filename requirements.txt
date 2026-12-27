@@ -1,0 +1,6 @@
+pymupdf
+langchain-text-splitters
+google-genai
+pymongo>=4.7
+streamlit
+python-dotenv
